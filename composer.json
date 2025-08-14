@@ -1,0 +1,24 @@
+{
+    "name": "reyoctnes/dotenv",
+    "description": "A simple PHP dotenv implementation",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Dotenv\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Dotenv\\Test\\": "tests/Dotenv/"
+        }
+    },
+    "require": {
+        "php": ">=7.0"
+    },
+     "extra": {
+        "branch-alias": {
+            "dev-master": "1.0"
+        }
+    }
+}
